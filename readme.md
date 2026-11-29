@@ -201,6 +201,7 @@
 - [One Potion Please!](https://github.com/ajtabjs/onepotionplease) - port by [aj](https://github.com/ajtabjs)
 - [Oneshot (Legacy)](https://github.com/67-Factory/oneshotthing) - ported by [Kitaylena](https://github.com/Kitaylena)
 - [Oneshot: World Machine Edition](https://github.com/MercuryWorkshop/webshot) - ported by [Mercury Workshop](https://github.com/MercuryWorkshop)
+- [Paint Drying Simulator](https://github.com/TheBlehLollipop/paint-drying-simulator) - port by [Lolipop](https://github.com/TheBlehLollipop)
 - [Paint the Town Red](https://github.com/Reeyuki/PttrWebport) - port by [reeyuki](https://github.com/Reeyuki)
 - [Papers, Please](https://github.com/dashiellbenton/ports/tree/main/papersplease) - Ported by [dasher](https://github.com/dashiellbenton)
 - [Patrick’s Parabox](https://github.com/puffrs/patrickparaboxweb) - Ported by [bog](https://github.com/puffrs)
