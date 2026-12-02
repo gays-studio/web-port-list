@@ -277,6 +277,7 @@
 - [Terraria](https://github.com/MercuryWorkshop/terraria-wasm), [2](https://github.com/web-ports/terraria) - ported by [Mercury Workshop](https://github.com/MercuryWorkshop), modified by [bread](https://github.com/genizy)
 - [Team Fortress 2](https://tf2.riddy.workers.dev/) - port by riddy
 - [That's Not My Neighbor](https://github.com/genizy/web-port/tree/main/thats-not-my-neighbor) - Ported by [bread](https://github.com/genizy)
+- [The Binding of Isaac: Rebirth](https://github.com/ajtabjs/wl-ports2/tree/main/boi-rebirth) - port by [aj](https://github.com/ajtabjs)
 - [The Binding of Isaac: Repentance](https://github.com/chiikabu/the-browsing-of-isaac) - port by [chiikabu](https://github.com/chiikabu)
 - [The Deadseat](https://github.com/TheBlehLollipop/The-Deadseat-Webport), [2](https://github.com/genizy/web-port/tree/main/deadseat) - Ported by [Lolipop](https://github.com/TheBlehLollipop)
 - [The Happyhills Homicide 2](https://nawsif.github.io/hhh2/) - port by [zaddy](http://zaddy.ftp.sh)
