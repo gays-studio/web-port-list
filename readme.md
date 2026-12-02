@@ -311,6 +311,7 @@
 - [Who's Your Daddy?](https://github.com/Reeyuki/daddygame), [2](https://github.com/web-ports/daddygame) - port by [reeyuki](https://reeyuki.neocities.org/)
 - [Witch's Heart](https://github.com/genizy/web-port/tree/main/witch-heart) - port by [bread](https://github.com/genizy)
 - [Wizards in Shorts](https://github.com/Reeyuki/WizardsInShorts) - port by [reeyuki](https://reeyuki.neocities.org/)
+- [Wobbledogs](https://github.com/Reeyuki/WobbleDogsWebport) - port by [reeyuki](https://reeyuki.neocities.org)
 - [Worldbox](https://gitlab.com/Shindo957-Official/worldfox) - port by [sexyplankton/SomeRandomFella](https://github.com/SomeRandomFella)
 - [Xash3D](https://github.com/btarg/Xash3D-Emscripten) - port by mittorn
 - [Yesterday's Meat](https://github.com/SoupcanUBG/Yesterdays-Meat) - port by [Soupcan](https://github.com/SoupcanUBG)
