@@ -315,7 +315,7 @@
 - [Yesterday's Meat](https://github.com/SoupcanUBG/Yesterdays-Meat) - port by [Soupcan](https://github.com/SoupcanUBG)
 - [Youtubers Life OMG!](https://github.com/Reeyuki/ytlifeomg) - port by [reeyuki](https://reeyuki.neocities.org/)
 - [You Want Half a Mounds Bar](https://github.com/wasm-rip/You-Want-Half-A-Mounds-Bar-Web) - port by dude
-- [Your Only Move is Hustle](https://github.com/web-ports/yomi-hustle) - port by [bog](https://github.com/puffrs)
+- [Your Only Move Is HUSTLE](https://github.com/obsidian-ports/Your-Only-Move-Is-HUSTLE), [2 (v0.13.0)](https://github.com/web-ports/yomi-hustle) - Port by [Nebelung](https://github.com/Nebelung-Dev) for [Obsidian Ports](https://github.com/obsidian-ports)
 - [Yume Nikki](https://github.com/genizy/web-port/tree/main/yume-nikki) - Ported by [bread](https://github.com/genizy)
 - [Zato](https://github.com/z4laxis/ZatoWebport) - port by [zalaxis](https://github.com/z4laxis)
 
