@@ -123,6 +123,7 @@
 - [Gambonanza](https://github.com/AlexBoops/Gambonanza-Port) - port by [Eric Larpman](https://github.com/AlexBoops)
 - [Getting Over It](https://github.com/genizy/web-port/tree/main/getting-over-it) - Ported by [slqnt](https://github.com/slqntdevss)
 - [Genital Jousting](https://github.com/degloved-net/genital-jousting) - port by [gurtmuncher](https://github.com/gurtmuncher)
+- [Goat Simulator](https://github.com/Kasisondr/goat-sim-webport) - port by [kas](https://github.com/Kasisondr)
 - [Geometry Dash](https://github.com/AlexBoops/geometry-dash-webport) - port by [bog/aukauk](https://github.com/aukauk)
 - [Gorilla Tag](https://github.com/web-ports/gorilla-tag), [2](https://github.com/xxskidxx69420-ai/gtag-webgl), [3](https://github.com/xxskidxx69420-ai/gtag-winterfeb2023-webgl) - port by [boolonx dot com](https://boolonx.com/)
 - [Granny](https://github.com/web-ports/granny), [2](https://github.com/woahhcrackers/GrannyWeb) - ports by [bread](https://github.com/genizy), [crackers](https://GitHub.com/woahhcrackers)
