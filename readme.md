@@ -238,6 +238,7 @@
 - [Sally Face](https://github.com/web-ports/sally-face) - port by [bread](https://github.com/genizy)
 - [Scoutdingo](https://github.com/web-ports/scoutdingo) - port by [burnedpopcorn](https://github.com/burnedpopcorn)
 - [SCP: Containment Breach](https://github.com/larpinguser/q8j) - port by [q8j](https://github.com/q8j-dev)
+- [Schedule I](https://github.com/thirstygithub/schedule-1-web) - port by [Thugalicious](https://github.com/thirstygithub)
 - [Scritchy Scratchy](https://github.com/c00lkiddtech/scratchy) - port by [c00lkiddtech](https://github.com/c00lkiddtech)
 - [Super Meat Boy](https://github.com/spawndotenter/super-meat-boy-webport/) - port by [spawn](https://github.com/spawndotenter)
 - [Sex with Hitler](https://github.com/q-29/swhport-fixed) - port by [aj](https://github.com/ajtabjs), fixed by [q-29](https://github.com/q-29)
