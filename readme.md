@@ -433,7 +433,7 @@
 - [Super Mario Galaxy](https://github.com/T4ctica1YT/SMGwebport) - Ported by [T4ctica1](https://github.com/T4ctica1YT)
 - [Super Mario Sunshine](https://truffled.lol/games/sms/index.html)
 - [Super Mario 64 FPS](https://github.com/gays-studio/sm64fps-port), [2](https://github.com/thecheetoman/smfps) - ported by [aj](https://github.com/ajtabjs)
-- [Sunky's Schoolhouse](https://github.com/gays-studio/sunkys-schoolhouse-webport) - ported by [aj](https://github.com/ajtabjs)
+- [Sunky's Schoolhouse](https://github.com/Teamhunter69/Sunkys-Schoolhouse-Android-Port/), [alt link](https://gamejolt.com/games/sunkymobile/822995) - ported by [Teamhunter69](https://github.com/Teamhunter69)
 - [Super Monkey Ball](https://monkeyball-online.pages.dev/) - ported by [Twilight](https://ko-fi.com/twilightpb)
 - [SUPERHOT](https://github.com/teaserlua/SuperHot-WebPort/tree/main) - port by [teaser.lua](https://github.com/teaserlua)
 - [Suzy Says](https://github.com/Vanta-git/SUZY) - port by [Mr. Coffee](https://github.com/Vanta-git)
