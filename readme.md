@@ -328,6 +328,7 @@
 - [Paint the Town Red](https://github.com/Reeyuki/PttrWebport) - port by [reeyuki](https://github.com/Reeyuki)
 - [Papers, Please](https://github.com/dashiellbenton/ports/tree/main/papersplease) - Ported by [dasher](https://github.com/dashiellbenton)
 - [PaRappa the Rapper 2](https://github.com/woahhcrackers/PaRappa2Web/) - port by [crackers](https://github.com/woahhcrackers)
+- [Pathogenic](https://github.com/mightyhammerheadtree/pathogenic/) - port by [mht](https://github.com/mightyhammerheadtree/)
 - [Patrick’s Parabox](https://github.com/gboiuokbc/patrickparaboxweb) - Ported by [bog](https://github.com/gboiuokbc)
 - [Pawshot](https://github.com/IordBeerus/Pawshot-mod-port) - port by [thatmilkdude](https://github.com/IordBeerus)
 - [PEAK](https://github.com/wasmdotrip/Peak-Port) - port by [dasher](https://github.com/dashiellbenton)
